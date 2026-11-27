@@ -1,0 +1,6 @@
+# clusters/kind-flux-demo/podinfo/namespace.yaml
+# Create a dedicated namespace for the sample app
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: podinfo
